@@ -378,23 +378,7 @@ When someone visits a shortened URL:
 
 
 
-\## Screenshots
 
-
-
-| Dashboard | My Links |
-
-|:---:|:---:|
-
-| !\[Dashboard](screenshots/dashboard.png) | !\[My Links](screenshots/my-links.png) |
-
-
-
-| Create Link | Profile |
-
-|:---:|:---:|
-
-| !\[Create Link](screenshots/create-link.png) | !\[Profile](screenshots/profile.png) |
 
 
 
